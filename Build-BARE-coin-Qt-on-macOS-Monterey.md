@@ -23,6 +23,12 @@ brew install qt5
 brew install rbenv/tap/openssl@1.0
 ```
 
+## Install Berkley DB 4 from Homebrew
+
+```shell
+brew install berkeley-db@4
+```
+
 ## Now you can configure and build...
 
 ```shell
