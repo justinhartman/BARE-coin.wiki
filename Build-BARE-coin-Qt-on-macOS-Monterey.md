@@ -32,7 +32,7 @@ brew install berkeley-db@4
 ## Now you can configure and build...
 
 ```shell
-BDB_PREFIX="/usr/local/opt/berkeley-db@4" SSL_PREFIX="/usr/local/opt/openssl@1.0" ./configure LDFLAGS=-L"${SSL_PREFIX}/lib" CPPFLAGS=-I"${SSL_PREFIX}/include" PKG_CONFIG_PATH="${SSL_PREFIX}/lib/pkgconfig" BDB_CFLAGS="${BDB_PREFIX}/include/" BDB_LIBS="${BDB_PREFIX}/lib/" --disable-gui-tests --disable-tests --disable-bench --no-recursion
+SSL_PREFIX="/usr/local/opt/openssl@1.0" ./configure LDFLAGS=-L"${SSL_PREFIX}/lib" CPPFLAGS=-I"${SSL_PREFIX}/include" PKG_CONFIG_PATH="${SSL_PREFIX}/lib/pkgconfig" --disable-gui-tests --disable-tests --disable-bench --no-recursion
 make
 make deploy
 ```
