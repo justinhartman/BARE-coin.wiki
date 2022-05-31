@@ -36,3 +36,6 @@ SSL_PREFIX="/usr/local/opt/openssl@1.0" ./configure LDFLAGS=-L"${SSL_PREFIX}/lib
 make
 make deploy
 ```
+![20220531_024849](https://user-images.githubusercontent.com/717118/171072290-c8198684-697d-4821-b059-0e682b5bc948.png)
+![20220531_024857](https://user-images.githubusercontent.com/717118/171072313-dc19a3db-8bcd-472f-b7ac-8b3fd9e4cc13.png)
+![20220531_024912](https://user-images.githubusercontent.com/717118/171072323-c7e307f8-2d1c-42eb-b39b-bba1cc169cdc.png)
